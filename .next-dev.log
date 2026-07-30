@@ -1,0 +1,38 @@
+
+> auto-top-parts@0.1.0 dev
+> next dev --port 3000
+
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.106:3000
+✓ Ready in 504ms
+Creating turbopack project {
+  dir: 'C:\\Users\\Quantum computer\\Desktop\\Auto top parts',
+  testMode: true
+}
+
+○ Compiling / ...
+ GET / 200 in 4.0s (next.js: 3.5s, application-code: 509ms)
+ GET / 200 in 230ms (next.js: 5ms, application-code: 225ms)
+ GET /products 200 in 880ms (next.js: 826ms, application-code: 54ms)
+ GET /contact 200 in 806ms (next.js: 700ms, application-code: 106ms)
+ GET /admin 200 in 784ms (next.js: 716ms, application-code: 68ms)
+ GET /admin/login 200 in 646ms (next.js: 484ms, application-code: 163ms)
+ GET /admin/login 200 in 88ms (next.js: 9ms, application-code: 80ms)
+ POST /api/auth/login 303 in 883ms (next.js: 807ms, application-code: 77ms)
+ GET /admin/login?error=invalid 200 in 152ms (next.js: 5ms, application-code: 147ms)
+ POST /api/auth/login 303 in 22ms (next.js: 4ms, application-code: 17ms)
+ GET /admin/login?error=invalid 200 in 80ms (next.js: 4ms, application-code: 75ms)
+ POST /api/auth/login 303 in 12ms (next.js: 3ms, application-code: 9ms)
+ GET /admin/login?error=invalid 200 in 87ms (next.js: 3ms, application-code: 84ms)
+ POST /api/auth/login 303 in 20ms (next.js: 6ms, application-code: 14ms)
+ GET /admin/login?error=invalid 200 in 64ms (next.js: 3ms, application-code: 61ms)
+ POST /api/auth/login 303 in 38ms (next.js: 4ms, application-code: 33ms)
+ GET /admin 200 in 221ms (next.js: 7ms, application-code: 214ms)
+ GET /admin/products 200 in 593ms (next.js: 536ms, application-code: 57ms)
+ GET /admin 200 in 68ms (next.js: 5ms, application-code: 62ms)
+ GET /admin/settings 200 in 696ms (next.js: 632ms, application-code: 65ms)
+ GET /admin/products 200 in 45ms (next.js: 5ms, application-code: 40ms)
+ GET /admin/products 200 in 165ms (next.js: 5ms, application-code: 160ms)
+ GET /admin/settings 200 in 43ms (next.js: 6ms, application-code: 38ms)
+ GET /admin 200 in 62ms (next.js: 5ms, application-code: 57ms)

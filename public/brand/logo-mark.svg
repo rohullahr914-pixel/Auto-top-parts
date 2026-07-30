@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Auto Top Parts mark">
+  <rect width="128" height="128" rx="18" fill="#050506"/>
+  <path d="M18 86 46 28h36l28 58H90l-6-14H44l-6 14H18Zm33-30h26L64 28 51 56Z" fill="#d9b76f"/>
+  <path d="M30 96h68" stroke="#9aa4b2" stroke-width="8" stroke-linecap="round"/>
+</svg>
